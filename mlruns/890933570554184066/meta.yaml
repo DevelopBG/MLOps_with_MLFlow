@@ -1,0 +1,6 @@
+artifact_location: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066
+creation_time: 1755518581475
+experiment_id: '890933570554184066'
+last_update_time: 1755518581475
+lifecycle_stage: active
+name: breast-cancer-rf-hp1

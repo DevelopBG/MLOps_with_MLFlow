@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/938106049278343820/8dd176a25e104f4c8d688aed9d8c2a38/artifacts
+deleted_time: 1755518441405
+end_time: 1755518239170
+entry_point_name: ''
+experiment_id: '938106049278343820'
+lifecycle_stage: deleted
+run_id: 8dd176a25e104f4c8d688aed9d8c2a38
+run_name: brawny-worm-937
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518239110
+status: 3
+tags: []
+user_id: banig

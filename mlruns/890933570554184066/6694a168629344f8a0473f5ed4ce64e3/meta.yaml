@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/6694a168629344f8a0473f5ed4ce64e3/artifacts
+end_time: 1755518591109
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: 6694a168629344f8a0473f5ed4ce64e3
+run_name: serious-sloth-996
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518591008
+status: 3
+tags: []
+user_id: banig

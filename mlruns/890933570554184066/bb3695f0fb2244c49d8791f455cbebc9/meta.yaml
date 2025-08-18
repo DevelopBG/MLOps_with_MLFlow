@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/bb3695f0fb2244c49d8791f455cbebc9/artifacts
+end_time: 1755518598887
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: bb3695f0fb2244c49d8791f455cbebc9
+run_name: polite-rook-309
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518582126
+status: 3
+tags: []
+user_id: banig

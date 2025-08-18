@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/1c4611035864475d8eee01c41f59eee0/artifacts
+end_time: 1755518590686
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: 1c4611035864475d8eee01c41f59eee0
+run_name: caring-vole-220
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518590583
+status: 3
+tags: []
+user_id: banig

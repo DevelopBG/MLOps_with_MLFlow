@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/0bdbc89aa5e64f85914c026d896625a2/artifacts
+end_time: 1755518591408
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: 0bdbc89aa5e64f85914c026d896625a2
+run_name: amusing-bass-878
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518591323
+status: 3
+tags: []
+user_id: banig

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/23e32d6610e541d083d47f1c3a4c00c5/artifacts
+end_time: 1755518591577
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: 23e32d6610e541d083d47f1c3a4c00c5
+run_name: luxuriant-smelt-291
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518591499
+status: 3
+tags: []
+user_id: banig

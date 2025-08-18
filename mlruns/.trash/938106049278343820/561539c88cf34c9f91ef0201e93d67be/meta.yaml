@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/938106049278343820/561539c88cf34c9f91ef0201e93d67be/artifacts
+deleted_time: 1755518441405
+end_time: 1755518298837
+entry_point_name: ''
+experiment_id: '938106049278343820'
+lifecycle_stage: deleted
+run_id: 561539c88cf34c9f91ef0201e93d67be
+run_name: traveling-mole-391
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518298782
+status: 3
+tags: []
+user_id: banig

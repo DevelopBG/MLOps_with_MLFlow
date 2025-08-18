@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/938106049278343820/3bea8bfbbf6447b3a1d83191606c20d9/artifacts
+deleted_time: 1755518441405
+end_time: 1755518122194
+entry_point_name: ''
+experiment_id: '938106049278343820'
+lifecycle_stage: deleted
+run_id: 3bea8bfbbf6447b3a1d83191606c20d9
+run_name: sincere-jay-805
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518122138
+status: 3
+tags: []
+user_id: banig

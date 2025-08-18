@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/890933570554184066/3272b4b4907b4d6cad6a56f1be1f975b/artifacts
+end_time: 1755518591313
+entry_point_name: ''
+experiment_id: '890933570554184066'
+lifecycle_stage: active
+run_id: 3272b4b4907b4d6cad6a56f1be1f975b
+run_name: sassy-snail-597
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518591237
+status: 3
+tags: []
+user_id: banig

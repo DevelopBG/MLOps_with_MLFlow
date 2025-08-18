@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/938106049278343820/a8d3dffaaa564db0bb80e19c30b9ba1a/artifacts
+deleted_time: 1755518441405
+end_time: 1755518371667
+entry_point_name: ''
+experiment_id: '938106049278343820'
+lifecycle_stage: deleted
+run_id: a8d3dffaaa564db0bb80e19c30b9ba1a
+run_name: fun-hen-967
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518356410
+status: 3
+tags: []
+user_id: banig

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/PYTHON_PROJECTS/MLOps_youtube/MLOps_with_MLFlow/mlruns/938106049278343820/16d0806ad700438798f1678bad432ac8/artifacts
+deleted_time: 1755518391172
+end_time: 1755518129841
+entry_point_name: ''
+experiment_id: '938106049278343820'
+lifecycle_stage: deleted
+run_id: 16d0806ad700438798f1678bad432ac8
+run_name: gifted-quail-98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755518112876
+status: 4
+tags: []
+user_id: banig
