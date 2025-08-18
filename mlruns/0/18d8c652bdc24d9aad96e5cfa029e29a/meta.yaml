@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/18d8c652bdc24d9aad96e5cfa029e29a/artifacts
+end_time: 1755352973172
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 18d8c652bdc24d9aad96e5cfa029e29a
+run_name: incongruous-flea-61
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755352970264
+status: 3
+tags: []
+user_id: banig

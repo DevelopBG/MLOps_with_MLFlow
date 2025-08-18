@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/becbbbb1274642ee9438b392b83b251a/artifacts
+end_time: 1755348675113
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: becbbbb1274642ee9438b392b83b251a
+run_name: trusting-gnu-340
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755348674923
+status: 3
+tags: []
+user_id: banig

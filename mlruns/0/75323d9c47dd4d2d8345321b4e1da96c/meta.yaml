@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/75323d9c47dd4d2d8345321b4e1da96c/artifacts
+end_time: 1755352588676
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 75323d9c47dd4d2d8345321b4e1da96c
+run_name: stylish-moth-130
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755352588222
+status: 4
+tags: []
+user_id: banig

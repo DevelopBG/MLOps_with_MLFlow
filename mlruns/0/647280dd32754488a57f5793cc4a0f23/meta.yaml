@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/647280dd32754488a57f5793cc4a0f23/artifacts
+end_time: 1755348933033
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 647280dd32754488a57f5793cc4a0f23
+run_name: masked-mare-401
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755348932868
+status: 3
+tags: []
+user_id: banig

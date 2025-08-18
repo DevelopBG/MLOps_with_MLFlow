@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/399295350695742089/576c150d53a4409e9d2c305b22981de3/artifacts
+deleted_time: 1755356108224
+end_time: 1755355937848
+entry_point_name: ''
+experiment_id: '399295350695742089'
+lifecycle_stage: deleted
+run_id: 576c150d53a4409e9d2c305b22981de3
+run_name: melodic-lark-863
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755355937151
+status: 4
+tags: []
+user_id: banig

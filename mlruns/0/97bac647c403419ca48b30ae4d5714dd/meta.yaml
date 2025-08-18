@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/97bac647c403419ca48b30ae4d5714dd/artifacts
+end_time: 1755349176668
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 97bac647c403419ca48b30ae4d5714dd
+run_name: illustrious-bug-274
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755349176594
+status: 3
+tags: []
+user_id: banig

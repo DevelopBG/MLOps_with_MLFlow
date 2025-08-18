@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6833b6f909cf4f279633c473bc9c9d9c/artifacts
+end_time: 1755352568046
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6833b6f909cf4f279633c473bc9c9d9c
+run_name: enchanting-pug-328
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755352567392
+status: 4
+tags: []
+user_id: banig

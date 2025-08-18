@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/7b3b2948ff7042bda3761538d46e155d/artifacts
+end_time: 1755352615005
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b3b2948ff7042bda3761538d46e155d
+run_name: classy-mouse-977
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755352614462
+status: 4
+tags: []
+user_id: banig

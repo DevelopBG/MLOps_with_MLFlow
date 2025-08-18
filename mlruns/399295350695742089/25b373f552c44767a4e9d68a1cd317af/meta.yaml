@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/399295350695742089/25b373f552c44767a4e9d68a1cd317af/artifacts
+deleted_time: 1755356108224
+end_time: 1755355995249
+entry_point_name: ''
+experiment_id: '399295350695742089'
+lifecycle_stage: deleted
+run_id: 25b373f552c44767a4e9d68a1cd317af
+run_name: receptive-slug-774
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755355994595
+status: 4
+tags: []
+user_id: banig

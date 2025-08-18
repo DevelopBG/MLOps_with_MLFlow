@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/b14af73a061f4b8c900c4729141cbd30/artifacts
+end_time: 1755352901854
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b14af73a061f4b8c900c4729141cbd30
+run_name: caring-duck-517
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755352901341
+status: 4
+tags: []
+user_id: banig

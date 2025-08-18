@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/30eb6b5d92e545d598c9409bc3e23ddf/artifacts
+end_time: 1755353899534
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 30eb6b5d92e545d598c9409bc3e23ddf
+run_name: languid-grub-326
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755353896948
+status: 3
+tags: []
+user_id: banig

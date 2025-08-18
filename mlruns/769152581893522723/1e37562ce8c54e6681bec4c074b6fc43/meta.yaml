@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/769152581893522723/1e37562ce8c54e6681bec4c074b6fc43/artifacts
+end_time: 1755509692824
+entry_point_name: ''
+experiment_id: '769152581893522723'
+lifecycle_stage: active
+run_id: 1e37562ce8c54e6681bec4c074b6fc43
+run_name: skittish-whale-597
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755509682812
+status: 3
+tags: []
+user_id: banig
